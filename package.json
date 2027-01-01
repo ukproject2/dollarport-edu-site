@@ -1,0 +1,12 @@
+{
+  "name": "dollarport-edu-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DollarPort Edu website and admin tools",
+  "scripts": {
+    "start": "node preview-server.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

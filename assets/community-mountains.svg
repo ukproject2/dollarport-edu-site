@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 260" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3284a3" stop-opacity=".65"/><stop offset="1" stop-color="#06263a" stop-opacity=".96"/></linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7fbff"/><stop offset="1" stop-color="#80b9d1" stop-opacity=".72"/></linearGradient>
+  </defs>
+  <path d="M0 217 138 111 190 154 301 45 392 160 472 94 563 194 662 74 765 176 850 108 941 203 1047 62 1161 183 1264 98 1440 206 1440 260 0 260Z" fill="url(#ridge)" opacity=".76"/>
+  <path d="m138 111 52 43 50-10-27 25-35-6-29 18-21-19-34 9Zm163-66 91 115-67-42-28 11-31-25 29-2Zm361 29 103 102-77-35-25 10-35-28 29 4Zm385-12 114 121-81-45-27 12-33-26 28 6Zm217 36 176 108-108-46-30 13-44-28 25 2Z" fill="url(#snow)" opacity=".83"/>
+  <path d="M0 232 150 152 249 187 365 111 464 194 581 145 702 218 840 146 962 219 1082 132 1199 205 1311 151 1440 222 1440 260 0 260Z" fill="#071a2c" opacity=".9"/>
+  <path d="m0 235 150-83 99 35 116-76 99 83 117-49 121 73 138-72 122 73 120-87 117 73 112-54 129 71" fill="none" stroke="#6ec6dc" stroke-opacity=".48" stroke-width="2"/>
+</svg>

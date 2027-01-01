@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 280" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="goldLine" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#e89b08"/><stop offset="1" stop-color="#ffd247"/></linearGradient>
+    <filter id="lineGlow" x="-10%" y="-100%" width="120%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#061b28" stop-opacity=".95"/><stop offset=".52" stop-color="#061b28" stop-opacity=".7"/><stop offset="1" stop-color="#061b28" stop-opacity=".05"/></linearGradient>
+  </defs>
+  <g opacity=".65" stroke="#27bdd2" stroke-width="1">
+    <path d="M700 0V210M790 0V210M880 0V210M970 0V210M1060 0V210M1150 0V210M1240 0V210M1330 0V210" opacity=".1"/>
+    <path d="M650 44H1440M650 92H1440M650 140H1440M650 188H1440" opacity=".12"/>
+  </g>
+  <g stroke-width="2" opacity=".75">
+    <path d="M728 57v43m0 10v31" stroke="#1ed49a"/><rect x="720" y="85" width="16" height="25" fill="#12b981"/>
+    <path d="M779 20v42m0 10v36" stroke="#1ed49a"/><rect x="771" y="52" width="16" height="22" fill="#12b981"/>
+    <path d="M833 70v40m0 11v42" stroke="#ed5d53"/><rect x="825" y="96" width="16" height="25" fill="#e6534a"/>
+    <path d="M886 29v35m0 13v37" stroke="#1ed49a"/><rect x="878" y="56" width="16" height="22" fill="#12b981"/>
+    <path d="M940 44v46m0 10v31" stroke="#1ed49a"/><rect x="932" y="75" width="16" height="27" fill="#12b981"/>
+    <path d="M994 17v48m0 12v40" stroke="#ed5d53"/><rect x="986" y="51" width="16" height="28" fill="#e6534a"/>
+    <path d="M1048 43v41m0 12v42" stroke="#1ed49a"/><rect x="1040" y="72" width="16" height="25" fill="#12b981"/>
+    <path d="M1102 2v42m0 12v42" stroke="#1ed49a"/><rect x="1094" y="31" width="16" height="27" fill="#12b981"/>
+    <path d="M1156 28v41m0 12v42" stroke="#ed5d53"/><rect x="1148" y="58" width="16" height="25" fill="#e6534a"/>
+    <path d="M1210 0v45m0 13v46" stroke="#1ed49a"/><rect x="1202" y="31" width="16" height="28" fill="#12b981"/>
+    <path d="M1264 12v42m0 12v44" stroke="#1ed49a"/><rect x="1256" y="40" width="16" height="27" fill="#12b981"/>
+    <path d="M1318 0v31m0 12v42" stroke="#ed5d53"/><rect x="1310" y="23" width="16" height="22" fill="#e6534a"/>
+    <path d="M1372 0v20m0 12v39" stroke="#1ed49a"/><rect x="1364" y="12" width="16" height="22" fill="#12b981"/>
+  </g>
+  <path d="M0 276 C210 274 368 270 518 263 C670 256 793 251 936 247 C1084 242 1163 211 1241 163 C1317 117 1363 89 1440 58 L1440 280Z" fill="#f5aa0d" opacity=".08"/>
+  <path d="M0 276 C210 274 368 270 518 263 C670 256 793 251 936 247 C1084 242 1163 211 1241 163 C1317 117 1363 89 1440 58" fill="none" stroke="url(#goldLine)" stroke-width="3" filter="url(#lineGlow)"/>
+  <rect width="1440" height="280" fill="url(#fade)"/>
+</svg>
